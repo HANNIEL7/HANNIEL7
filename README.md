@@ -103,30 +103,6 @@
     </td>
   </tr>
 </table>
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3 align="center">Rotina</h3>
-      <p align="center"><sub>APLICATIVO DE PRODUTIVIDADE</sub></p>
-      <p>App pessoal em <b>Java/Spring Boot</b>, construído como laboratório de arquitetura. Modelagem de domínio (<code>Hábito</code>, <code>RegistroDeHábito</code>, <code>CreditoDeCompensacao</code>) e testes de existência para separar entidades de casos de uso.</p>
-      <p align="center"><img src="https://skillicons.dev/icons?i=java,spring"/></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">API Música &amp; Humor</h3>
-      <p align="center"><sub>RECOMENDAÇÃO MUSICAL POR HUMOR</sub></p>
-      <p>Reconstruída do zero seguindo <b>Clean Architecture</b>. Um único caso de uso unifica o fluxo anônimo (catálogo mock) e o autenticado (top tracks via Spotify).</p>
-      <p align="center"><img src="https://skillicons.dev/icons?i=java,spring,ts,react"/></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center"><a href="https://github.com/HANNIEL7/GerenciadorDeTarefasAPI">Gerenciador de Tarefas</a></h3>
-      <p align="center"><sub>API REST</sub></p>
-      <p>API com autenticação <b>JWT</b>, persistência em <b>MongoDB</b> e servidor <b>Express</b>.</p>
-      <p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb"/></p>
-    </td>
-  </tr>
-</table>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0071fc,100:00BFFF&height=2"/>
 
 <h2 align="center">Desempenho no GitHub</h2>
