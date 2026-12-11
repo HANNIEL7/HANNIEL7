@@ -63,7 +63,46 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0071fc,100:00BFFF&height=2"/>
 
-<h2 align="center">Projetos em destaque</h2>
+<h2 align="center">Projetos públicos em destaque</h2>
+
+<p align="center"><b>Explore meus projetos com repositório público:</b> aplicações, APIs e materiais de estudo disponíveis para consulta.</p>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center"><a href="https://github.com/HANNIEL7/NEXORA">NEXORA</a></h3>
+      <p align="center"><sub>GESTÃO PARA PEQUENOS COMÉRCIOS</sub></p>
+      <p>Aplicação demonstrativa para acompanhar vendas, estoque e previsão de demanda, com chat para consultar os dados da operação.</p>
+      <p align="center"><img src="https://skillicons.dev/icons?i=react,ts,nestjs,sqlite"/></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center"><a href="https://github.com/HANNIEL7/ecorota-coletor">EcoRota Coletor</a></h3>
+      <p align="center"><sub>APLICATIVO DE COLETA</sub></p>
+      <p>Aplicativo organizado em camadas inspiradas na Clean Architecture, com telas para rotas, pontos, fechamento de rota e registro de ocorrências.</p>
+      <p align="center"><a href="https://github.com/HANNIEL7/ecorota-coletor">Ver repositório público</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center"><a href="https://github.com/HANNIEL7/Cria-mais-Api">Cria Mais</a></h3>
+      <p align="center"><sub>REVISÃO DE CAMPANHAS E ARTES</sub></p>
+      <p>Back-end para organizar campanhas, analisar artes e apoiar correções com aprovação humana antes da exportação.</p>
+      <p align="center"><img src="https://skillicons.dev/icons?i=python,fastapi,docker"/></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/HANNIEL7/FundamentosDocker">Fundamentos Docker</a></h3>
+      <p align="center"><sub>GUIA DE ESTUDO</sub></p>
+      <p>Material educacional com conceitos, comandos e práticas para criar, executar e gerenciar containers.</p>
+      <p align="center"><img src="https://skillicons.dev/icons?i=docker"/></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/HANNIEL7/Gerador_De_Relatorio">Gerador de Relatório de Vendas</a></h3>
+      <p align="center"><sub>PYTHON + GOOGLE SHEETS</sub></p>
+      <p>Automatiza a criação de planilhas de vendas, com dados de produtos, fórmulas de totais e formatação.</p>
+      <p align="center"><img src="https://skillicons.dev/icons?i=python"/></p>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
